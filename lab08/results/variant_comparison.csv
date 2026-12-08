@@ -1,0 +1,8 @@
+variant,accuracy,latency_p50_ms,serialized_bytes,backend
+baseline,0.892,2.3146500000000003,4079896,fp32
+pruned,0.9058,2.5183999999999997,4079896,fp32
+distilled,0.8846,1.3008000000000002,444376,fp32
+dynamic_quant,0.8919,3.0134999999999996,1252940,onednn
+static_quant,0.8922,2.54965,1035517,onednn
+pruned_plus_dynamic,0.9057,3.1969,1252940,onednn
+distilled_plus_dynamic,0.8842,1.80015,161804,onednn

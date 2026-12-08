@@ -1,0 +1,71 @@
+student: Khalid Chalabi (73716)
+dataset_name: adult
+openml_version: 2
+random_seed: 42
+train_split_ratio: 0.7
+test_split_ratio: 0.3
+target_column: income
+features:
+  numerical:
+  - age
+  - fnlwgt
+  - education-num
+  - capital-gain
+  - capital-loss
+  - hours-per-week
+  categorical:
+  - workclass
+  - education
+  - marital-status
+  - occupation
+  - relationship
+  - race
+  - sex
+  - native-country
+engineered_features:
+- capital_net
+- hours_per_age
+pipeline_version: 2.0.0
+data_hashes:
+  processed_train_sha256: f675b23dff94df0a65da5a26f41d29c76daa4b8c8a4df9c93b7016412daa16d4
+  processed_test_sha256: 78963484bb3e637f47cf05ebdfd6aa8def5e4335774ab4fa490e815125e113d2
+validation_summary:
+  total_rows: 48842
+  total_columns: 15
+  range_violations_count: 0
+  missing_summary:
+    workclass:
+      question_marks: 0
+      null_values: 2799
+      total_missing: 2799
+      percentage: 5.73
+    occupation:
+      question_marks: 0
+      null_values: 2809
+      total_missing: 2809
+      percentage: 5.75
+    native-country:
+      question_marks: 0
+      null_values: 857
+      total_missing: 857
+      percentage: 1.75
+audit_summary:
+  total_duplicate_feature_rows: 111
+  conflicting_groups_count: 5
+  conflicting_rows_count: 10
+  sampled_rows_count: 50
+  manual_check_anomalies: []
+metrics:
+  without_derived_features:
+    accuracy: 0.8559
+    f1: 0.6658
+    precision: 0.7481
+    recall: 0.5998
+  with_derived_features:
+    accuracy: 0.8585
+    f1: 0.6712
+    precision: 0.7555
+    recall: 0.6038
+  delta:
+    accuracy_change: 0.0026
+    f1_change: 0.0054

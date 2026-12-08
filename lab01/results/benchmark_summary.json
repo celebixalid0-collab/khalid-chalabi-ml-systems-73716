@@ -1,0 +1,29 @@
+{
+  "student": "Khalid Chalabi (73716)",
+  "dataset": "sklearn.datasets.load_breast_cancer",
+  "split": {
+    "train": 398,
+    "test": 171,
+    "seed": 42
+  },
+  "models": [
+    {
+      "model": "LogisticRegression",
+      "test_accuracy": 0.9415,
+      "train_median_ms": 124.0687,
+      "infer_median_ms": 0.1779,
+      "size_bytes": 1103,
+      "size_kb": 1.08,
+      "rss_mb": 163.12
+    },
+    {
+      "model": "RandomForestClassifier",
+      "test_accuracy": 0.9357,
+      "train_median_ms": 161.9035,
+      "infer_median_ms": 4.9263,
+      "size_bytes": 290889,
+      "size_kb": 284.07,
+      "rss_mb": 164.77
+    }
+  ]
+}

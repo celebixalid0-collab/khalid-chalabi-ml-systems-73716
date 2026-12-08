@@ -1,0 +1,46 @@
+{
+  "target": "http://127.0.0.1:8000",
+  "duration_per_point": "5s",
+  "results": [
+    {
+      "concurrency": 1,
+      "requests": 98,
+      "failures": 0,
+      "mean_ms": 7.809929591864917,
+      "p50_ms": 7.0,
+      "p95_ms": 9.0,
+      "p99_ms": 45.0,
+      "requests_per_second": 23.28424022836855
+    },
+    {
+      "concurrency": 10,
+      "requests": 798,
+      "failures": 0,
+      "mean_ms": 22.201493358364846,
+      "p50_ms": 19.0,
+      "p95_ms": 38.0,
+      "p99_ms": 96.0,
+      "requests_per_second": 173.48702253231565
+    },
+    {
+      "concurrency": 50,
+      "requests": 1021,
+      "failures": 0,
+      "mean_ms": 193.35994887366505,
+      "p50_ms": 190.0,
+      "p95_ms": 250.0,
+      "p99_ms": 400.0,
+      "requests_per_second": 220.62309993689982
+    },
+    {
+      "concurrency": 100,
+      "requests": 1018,
+      "failures": 0,
+      "mean_ms": 426.13170392926446,
+      "p50_ms": 390.0,
+      "p95_ms": 680.0,
+      "p99_ms": 1700.0,
+      "requests_per_second": 216.96220657673004
+    }
+  ]
+}

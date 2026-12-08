@@ -1,0 +1,116 @@
+{
+  "global_unstructured": [
+    {
+      "target_sparsity": 0.0,
+      "accuracy_pre_ft": 0.892,
+      "accuracy_post_ft": 0.892,
+      "latency_ms": 20.152550074271858,
+      "storage_kb": 3690.595703125,
+      "dense_kb": 3985.015625,
+      "compression_ratio": 1.07977571794865
+    },
+    {
+      "target_sparsity": 0.25,
+      "accuracy_pre_ft": 0.8923,
+      "accuracy_post_ft": 0.9073,
+      "latency_ms": 18.924149975646287,
+      "storage_kb": 3028.6640625,
+      "dense_kb": 3985.0458984375,
+      "compression_ratio": 1.3157767967002778
+    },
+    {
+      "target_sparsity": 0.5,
+      "accuracy_pre_ft": 0.8898,
+      "accuracy_post_ft": 0.9058,
+      "latency_ms": 21.112100046593696,
+      "storage_kb": 2203.1728515625,
+      "dense_kb": 3985.0458984375,
+      "compression_ratio": 1.8087758732190657
+    },
+    {
+      "target_sparsity": 0.75,
+      "accuracy_pre_ft": 0.8887,
+      "accuracy_post_ft": 0.9066,
+      "latency_ms": 22.268900007475168,
+      "storage_kb": 1291.0830078125,
+      "dense_kb": 3985.0458984375,
+      "compression_ratio": 3.0865915470372576
+    },
+    {
+      "target_sparsity": 0.9,
+      "accuracy_pre_ft": 0.837,
+      "accuracy_post_ft": 0.9027,
+      "latency_ms": 19.356850010808557,
+      "storage_kb": 683.32421875,
+      "dense_kb": 3985.0458984375,
+      "compression_ratio": 5.8318522731819975
+    },
+    {
+      "target_sparsity": 0.95,
+      "accuracy_pre_ft": 0.6066,
+      "accuracy_post_ft": 0.8969,
+      "latency_ms": 18.5112000326626,
+      "storage_kb": 463.4873046875,
+      "dense_kb": 3985.0458984375,
+      "compression_ratio": 8.59796127776221
+    }
+  ],
+  "layerwise_unstructured": [
+    {
+      "target_sparsity": 0.0,
+      "accuracy_pre_ft": 0.892,
+      "accuracy_post_ft": 0.892,
+      "latency_ms": 19.027699949219823
+    },
+    {
+      "target_sparsity": 0.25,
+      "accuracy_pre_ft": 0.8635,
+      "accuracy_post_ft": 0.9056,
+      "latency_ms": 19.234349951148033
+    },
+    {
+      "target_sparsity": 0.5,
+      "accuracy_pre_ft": 0.7926,
+      "accuracy_post_ft": 0.9032,
+      "latency_ms": 18.624700023792684
+    },
+    {
+      "target_sparsity": 0.75,
+      "accuracy_pre_ft": 0.3428,
+      "accuracy_post_ft": 0.8912,
+      "latency_ms": 18.801650032401085
+    },
+    {
+      "target_sparsity": 0.9,
+      "accuracy_pre_ft": 0.0718,
+      "accuracy_post_ft": 0.8298,
+      "latency_ms": 217.73495007073507
+    },
+    {
+      "target_sparsity": 0.95,
+      "accuracy_pre_ft": 0.1,
+      "accuracy_post_ft": 0.7842,
+      "latency_ms": 17.5557000329718
+    }
+  ],
+  "structured_filter": [
+    {
+      "filter_sparsity": 0.1,
+      "accuracy_pre_ft": 0.8404,
+      "accuracy_post_ft": 0.9034,
+      "latency_ms": 18.314349988941103
+    },
+    {
+      "filter_sparsity": 0.25,
+      "accuracy_pre_ft": 0.5014,
+      "accuracy_post_ft": 0.9003,
+      "latency_ms": 19.69125005416572
+    },
+    {
+      "filter_sparsity": 0.5,
+      "accuracy_pre_ft": 0.2664,
+      "accuracy_post_ft": 0.8913,
+      "latency_ms": 17.611199989914894
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "student": "Khalid Chalabi (73716)",
+  "seed": 42,
+  "train_samples": 16000,
+  "test_samples": 10000,
+  "model": "KhalidConvNet (Lab 03 CNN)",
+  "data_root": "C:\\Users\\Tuan\\Desktop\\KhalidDers\\ml-systems-labs\\data\\fashion-mnist",
+  "individual_project_proposal": "left untouched per request"
+}

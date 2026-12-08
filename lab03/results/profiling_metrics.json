@@ -1,0 +1,30 @@
+{
+  "student": "Khalid Chalabi (73716)",
+  "MLP": {
+    "parameters": 235146,
+    "thop_macs": 234752,
+    "thop_flops": 469504,
+    "median_latency_b1_ms": 0.18364999999999998,
+    "median_latency_b128_ms": 1.0928499999999999,
+    "val_accuracy": 0.8816,
+    "test_accuracy": 0.8753
+  },
+  "CNN": {
+    "parameters": 20490,
+    "thop_macs": 1031744,
+    "thop_flops": 2063488,
+    "median_latency_b1_ms": 0.68285,
+    "median_latency_b128_ms": 17.848750000000003,
+    "val_accuracy": 0.8956,
+    "test_accuracy": 0.8974
+  },
+  "Attention": {
+    "parameters": 71818,
+    "thop_macs": 591488,
+    "thop_flops": 1182976,
+    "median_latency_b1_ms": 0.34155,
+    "median_latency_b128_ms": 2.4321,
+    "val_accuracy": 0.8606,
+    "test_accuracy": 0.8591
+  }
+}

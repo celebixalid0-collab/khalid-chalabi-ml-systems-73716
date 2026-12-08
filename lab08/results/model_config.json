@@ -1,0 +1,7 @@
+{
+  "student": "Khalid Chalabi (73716)",
+  "class": "KhalidStudentCNN",
+  "module": "models",
+  "artifact": "deployment_model.pt",
+  "accuracy": 0.8846
+}

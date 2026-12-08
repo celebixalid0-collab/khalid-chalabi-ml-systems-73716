@@ -1,0 +1,35 @@
+{
+  "student": "Khalid Chalabi (73716)",
+  "dataset": "make_moons (n=100, noise=0.1)",
+  "architecture": "2 -> 8 -> 1 (ReLU, Sigmoid)",
+  "loss_function": "Binary Cross-Entropy (BCE)",
+  "epochs": 40,
+  "trials": 5,
+  "custom_engine": {
+    "times_ms": [
+      3600.788899930194,
+      2489.535600063391,
+      2678.99479996413,
+      2810.2947999723256,
+      2852.870300062932
+    ],
+    "median_time_ms": 2810.2947999723256,
+    "mean_time_ms": 2886.4968799985945,
+    "final_loss_median": 0.3288413559411983,
+    "final_accuracy_median": 0.88
+  },
+  "pytorch_engine": {
+    "times_ms": [
+      43.447400094009936,
+      11.730399914085865,
+      12.443299987353384,
+      28.85300002526492,
+      13.625299907289445
+    ],
+    "median_time_ms": 13.625299907289445,
+    "mean_time_ms": 22.01987998560071,
+    "final_loss_median": 0.3517993688583374,
+    "final_accuracy_median": 0.8399999737739563
+  },
+  "slowdown_custom_vs_pytorch": 206.2556288004227
+}

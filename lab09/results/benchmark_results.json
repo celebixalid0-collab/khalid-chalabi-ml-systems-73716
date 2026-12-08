@@ -1,0 +1,180 @@
+{
+  "student": "Khalid Chalabi (73716)",
+  "protocol": {
+    "student": "Khalid Chalabi (73716)",
+    "workload": "single-image Fashion-MNIST inference with the distilled KhalidStudentCNN",
+    "warmup_calls": 10,
+    "latency_repetitions": 100,
+    "seed": 42,
+    "conditions": "CPU, one PyTorch intra-op thread, AC power; background applications remained open, so OS scheduling may affect timings",
+    "test_images": 10000,
+    "batch_throughput_repetitions": 20
+  },
+  "cpu": {
+    "name": "12th Gen Intel(R) Core(TM) i9-12900H",
+    "hz_advertised": "2.9180 GHz",
+    "arch": "AMD64",
+    "physical_cores": 14,
+    "logical_cores": 20
+  },
+  "single_image_latency": {
+    "p50_ms": 1.2937500000000002,
+    "p95_ms": 1.672875,
+    "p99_ms": 1.985941000000001,
+    "mean_ms": 1.3583289999999997,
+    "std_ms": 0.1890486957175988
+  },
+  "batch_throughput": [
+    {
+      "batch_size": 1,
+      "median_ms": 1.4477,
+      "throughput_images_s": 690.7508461697867
+    },
+    {
+      "batch_size": 2,
+      "median_ms": 2.21685,
+      "throughput_images_s": 902.1810226221892
+    },
+    {
+      "batch_size": 4,
+      "median_ms": 1.4221499999999998,
+      "throughput_images_s": 2812.642829518687
+    },
+    {
+      "batch_size": 8,
+      "median_ms": 6.92465,
+      "throughput_images_s": 1155.2930473020297
+    },
+    {
+      "batch_size": 16,
+      "median_ms": 8.6677,
+      "throughput_images_s": 1845.9337540524014
+    },
+    {
+      "batch_size": 32,
+      "median_ms": 15.82135,
+      "throughput_images_s": 2022.5834078634248
+    },
+    {
+      "batch_size": 64,
+      "median_ms": 30.403799999999997,
+      "throughput_images_s": 2105.000032890626
+    },
+    {
+      "batch_size": 128,
+      "median_ms": 66.30865,
+      "throughput_images_s": 1930.3665509703485
+    }
+  ],
+  "thread_scaling": [
+    {
+      "threads": 1,
+      "p50_ms_mean": 1.3014500000000002,
+      "p50_ms_std": 0.10621431165337376,
+      "speedup": 1.0,
+      "ideal_linear": 1.0
+    },
+    {
+      "threads": 2,
+      "p50_ms_mean": 1.0102833333333334,
+      "p50_ms_std": 0.03740936825627147,
+      "speedup": 1.2882029793622252,
+      "ideal_linear": 2.0
+    },
+    {
+      "threads": 4,
+      "p50_ms_mean": 0.8879666666666667,
+      "p50_ms_std": 0.07902677288952983,
+      "speedup": 1.4656518638087017,
+      "ideal_linear": 4.0
+    },
+    {
+      "threads": 8,
+      "p50_ms_mean": 1.66645,
+      "p50_ms_std": 0.30002358657278944,
+      "speedup": 0.7809715262984189,
+      "ideal_linear": 8.0
+    },
+    {
+      "threads": 20,
+      "p50_ms_mean": 1.9027166666666666,
+      "p50_ms_std": 0.09185970734404356,
+      "speedup": 0.6839956903725376,
+      "ideal_linear": 20.0
+    }
+  ],
+  "roofline": [
+    {
+      "workload": "matmul-128",
+      "size": 128,
+      "seconds": 0.00018610002007335424,
+      "achieved_gflops": 22.537901921486892
+    },
+    {
+      "workload": "matmul-256",
+      "size": 256,
+      "seconds": 0.001407400006428361,
+      "achieved_gflops": 23.841432319694945
+    },
+    {
+      "workload": "matmul-512",
+      "size": 512,
+      "seconds": 0.011552199954167008,
+      "achieved_gflops": 23.236739068316794
+    },
+    {
+      "workload": "matmul-1024",
+      "size": 1024,
+      "seconds": 0.09133909991942346,
+      "achieved_gflops": 23.511110246263033
+    },
+    {
+      "workload": "matmul-2048",
+      "size": 2048,
+      "seconds": 0.7744997999398038,
+      "achieved_gflops": 22.18188976334825
+    },
+    {
+      "workload": "elementwise-add",
+      "size": 8000000,
+      "seconds": 0.010073899931740016,
+      "achieved_gflops": null,
+      "bandwidth_gb_s": 9.529576494752652
+    }
+  ],
+  "runtime_comparison": {
+    "pytorch_trial_p50_ms": [
+      2.90625,
+      2.84645,
+      2.6647999999999996
+    ],
+    "onnx_trial_p50_ms": [
+      0.26995,
+      0.27590000000000003,
+      0.21895
+    ],
+    "pytorch_mean_ms": 2.8058333333333336,
+    "onnx_mean_ms": 0.25493333333333335,
+    "difference_ms": 2.5509000000000004,
+    "pooled_trial_variation_ms": 0.1295830300103633,
+    "difference_exceeds_run_variation": true
+  },
+  "carbon_estimates": {
+    "training": {
+      "energy_kwh": 0.00023134949582848843,
+      "cpu_energy_kwh": 6.265206923735009e-05,
+      "emissions_kg": 0.0001361723132446483,
+      "tracker_emissions_kg": 0.0001361723132446483,
+      "workload_seconds": 26.42582530004438,
+      "status": "measured"
+    },
+    "inference": {
+      "energy_kwh": 9.719462319814168e-05,
+      "cpu_energy_kwh": 2.4765186870836548e-05,
+      "emissions_kg": 5.720875521442619e-05,
+      "tracker_emissions_kg": 5.720875521442619e-05,
+      "workload_seconds": 9.13254850008525,
+      "status": "measured"
+    }
+  }
+}

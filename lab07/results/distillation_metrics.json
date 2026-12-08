@@ -1,0 +1,24 @@
+{
+  "teacher_baseline": {
+    "parameters": 1017602,
+    "accuracy": 0.892,
+    "latency_median_ms": 19.836149993352592,
+    "size_kb": 3985.2900390625
+  },
+  "student_distilled": {
+    "parameters": 108958,
+    "accuracy": 0.8846,
+    "latency_median_ms": 9.377249982208014,
+    "size_kb": 435.0703125,
+    "train_time_sec": 40.74947100004647
+  },
+  "student_plain": {
+    "parameters": 108958,
+    "accuracy": 0.8735,
+    "latency_median_ms": 8.813600055873394,
+    "train_time_sec": 52.56770370004233
+  },
+  "kd_accuracy_delta": 0.011099999999999999,
+  "compression_vs_teacher": 9.33939683180675,
+  "speedup_vs_teacher": 2.115348319708746
+}
